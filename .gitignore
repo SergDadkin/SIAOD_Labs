@@ -54,12 +54,13 @@ M3-trees/*
 M3-trees/attachments/*
 !M3-trees/attachments/lab05-bst-starter.py
 
-# --- Папка M4 (Лабораторная №6) ---
+# --- Папка M4 (Лабораторные №6 и №7) ---
 !M4-search-and-hashing/
 M4-search-and-hashing/*
 !M4-search-and-hashing/attachments/
 M4-search-and-hashing/attachments/*
 !M4-search-and-hashing/attachments/lab06-search-starter.py
+!M4-search-and-hashing/attachments/lab07-substring-search-starter.py
 
 # =====================================================================
 # НАСТРОЙКА ВИДИМОСТИ ДЛЯ ДОМАШНИХ ЗАДАНИЙ (Папка Cases)
@@ -85,5 +86,6 @@ Cases/attachments/*
 !deque_benchmark_results.png
 !lab03_*.png
 !lab06_*.png
+!lab07_*.png
 !README.md
 !.gitignore

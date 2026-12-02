@@ -43,7 +43,7 @@ def quicksort(data: list[int]) -> list[int]:
 
 
 if __name__ == "__main__":
-    example = [5, 2, 9, 1, 7]
+    example = [5, 2, 2, 9, 1, 7]
     print("Input :", example)
     print("Sorted:", quicksort(example))
     print("Dupes :", quicksort([7, 7]))
