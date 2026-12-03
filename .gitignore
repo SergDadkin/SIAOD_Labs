@@ -66,7 +66,6 @@ M4-search-and-hashing/attachments/*
 # =====================================================================
 # НАСТРОЙКА ВИДИМОСТИ ДЛЯ ДОМАШНИХ ЗАДАНИЙ (Папка Cases)
 # =====================================================================
-# Вместо "Cases/" пишем "Cases/*", чтобы разрешить исключения
 Cases/*
 !Cases/attachments/
 Cases/attachments/*
@@ -74,10 +73,15 @@ Cases/attachments/*
 !Cases/attachments/dz01-ai-code.py
 !Cases/attachments/dz01-ai-code-fixed.py
 !Cases/attachments/dz01-verification-starter.py
-# Разрешаем видимость файлов ДЗ-02, ДЗ-03, ДЗ-04 (раскомментировано)
+# Разрешаем видимость файлов ДЗ-02, ДЗ-03, ДЗ-04
 !Cases/attachments/dz02-bst-height-starter.py
 !Cases/attachments/dz03-log-anomalies-starter.py
 !Cases/attachments/dz04-semantic-matching-starter.py
+
+# Разрешаем папку с графиками и сами png-файлы
+!Cases/attachments/plots/
+Cases/attachments/plots/*
+!Cases/attachments/plots/*.png
 
 # =====================================================================
 # РАЗРЕШЕННЫЕ ГРАФИКИ И ОТЧЕТЫ (В КОРНЕ)
